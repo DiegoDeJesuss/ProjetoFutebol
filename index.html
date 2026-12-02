@@ -8,7 +8,7 @@
         integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
     <link rel="stylesheet" href="style.css">
 
-    <title>Document</title>
+    <title>Projeto Camisa 10 | Início</title>
 </head>
 
 <body>
@@ -24,12 +24,12 @@
 
         <nav class="collapse navbar-collapse" id="navbarSupportedContent">
             <ul class="nav_menu navbar-nav me-auto mb-2 mb-lg-0">
-                <li><a href="./jogadores.html">JOGADORES</li></a>
-                <li><a href="">GALERIA</li></a>
-                <li><a href="#sobre">SOBRE</li></a>
+                    <li><a href="./jogadores.html">JOGADORES</a></li>
+                    <li><a href="./galeria.html">GALERIA</a></li>
+                    <li><a href="#sobre">SOBRE</a></li>
             </ul>
+            <a class="contact-button" href="./contato.html">CONTATO</a>
         </nav>
-        <a    href="./contato.html"><button class="collapse navbar-collapse" id="navbarSupportedContent">CONTATO</button></a>
     </header>
     <div class="Logo">
         <img src="Logo.png" alt="Logo seleção">
@@ -38,7 +38,8 @@
     <!-- margin-left: 20px; -->
 
 
-    <section class="imagens">
+    <main class="home-main">
+    <section class="imagens" aria-label="Galeria de jogadores">
         <img src="./img/Imagem1.jpg" alt="jogador1">
 <!--          <img src="https://i.pinimg.com/originals/8c/e4/ee/8ce4ee71f5db0e25438f27db961a7f6a.jpg" alt="Jogador2"> -->
         <img src="./img/imagem2.jpg" alt="jogador2">
@@ -47,8 +48,6 @@
         <!-- <img src="https://i.pinimg.com/originals/81/f2/ed/81f2ed05f0eaf2a0362e8280f0ed85a8.jpg" alt="Jogador5"> -->
     </section>
 
-    <main>
-        
         <!-- SOBRE -->
         <article class="sobre" id="sobre">
             <div class="interface">
@@ -68,15 +67,13 @@
         
 
                         <div>
-                            <a href="contato.html">
-                                <button  class="sobre-btn">Entre em contato</button>
-                            </a>
+                            <a class="sobre-btn" href="contato.html">Entre em contato</a>
                         </div>
                     </div>
 
 
                     <div class="img-sobre">
-                        <img src="./img/treinador.jpg" alt="">
+                        <img src="./img/treinador.jpg" alt="Treinador de futebol orientando um jogador">
                     </div>
                     
                 </div>
@@ -86,28 +83,9 @@
     
     
     
-        <!-- <footer>
-            <ul>
-                <li>saf</li>
-                <li>asfas</li>
-                <li>fasfas</li>
-            </ul>
-            <ul>
-                <li>safas</li>
-                <li>safaasf</li>
-                <li>fasfasf</li>
-            </ul>
-            <ul>
-                <li>safas</li>
-                <li>safaasf</li>
-                <li>fasfasf</li>
-            </ul>
-        </footer> -->
-
-
         <footer>
             <div class="container">
-              <footer class="d-flex flex-wrap justify-content-between align-items-center py-3 my-4 border-top">
+              <div class="d-flex flex-wrap justify-content-between align-items-center py-3 my-4 border-top">
                 <div class="col-md-4 d-flex align-items-center">
                   <a href="/" class="mb-3 me-2 mb-md-0 text-body-secondary text-decoration-none lh-1">
                     <!-- <svg class="bi" width="30" height="24"><use xlink:href="#bootstrap"/></svg> -->
@@ -121,7 +99,7 @@
                   <li class="ms-3"><a class="text-body-secondary" href="#"><svg class="bi" width="24" height="24"><use xlink:href="#instagram"/></svg></a></li>
                   <li class="ms-3"><a class="text-body-secondary" href="#"><svg class="bi" width="24" height="24"><use xlink:href="#facebook"/></svg></a></li>
                 </ul>
-              </footer>
+              </div>
               <svg xmlns="http://www.w3.org/2000/svg" class="d-none">
                 <symbol id="bootstrap" viewBox="0 0 118 94">
                   <title>Bootstrap</title>
@@ -142,16 +120,18 @@
             <div class="b-example-divider"></div>
             
             <div class="container">
-              <footer class="py-3 my-4">
+              <div class="py-3 my-4">
+                <nav aria-label="Navegação do rodapé">
                 <ul class="nav justify-content-center border-bottom pb-3 mb-3">
                   <li class="nav-item"><a href="./index.html" class="nav-link px-2 text-body-secondary">Home</a></li>
                   <li class="nav-item"><a href="./jogadores.html" class="nav-link px-2 text-body-secondary">Jogadores</a></li>
-                  <li class="nav-item"><a href="#" class="nav-link px-2 text-body-secondary">Galeria</a></li>
+                  <li class="nav-item"><a href="./galeria.html" class="nav-link px-2 text-body-secondary">Galeria</a></li>
                   <li class="nav-item"><a href="#" class="nav-link px-2 text-body-secondary">FAQs</a></li>
                   <li class="nav-item"><a href="./index.html#sobre" class="nav-link px-2 text-body-secondary">Sobre</a></li>
                 </ul>
+                </nav>
                 <p class="text-center text-body-secondary">&copy; 2024 Company, Diego de Jesus</p>
-              </footer>
+              </div>
             </div>
           </footer>
       
