@@ -8,7 +8,9 @@
 
 body{
     width: 100%;
-    height: 1000px;
+    min-height: 100vh;
+    height: auto;
+    overflow-x: hidden;
     /* background-color: #60a5fa; */
     background-color: rgb(6, 8, 29);
 }
@@ -32,7 +34,9 @@ header {
     justify-content: flex-end;
     align-items: center;
 }
-.home{
+/* Cabeçalho compartilhado e marca da página inicial */
+.home,
+body[data-page="home"] header > a[href="#"] {
     gap: 20px;
     padding: 0px 20px 0px 0px ;
     background: #007bff;
@@ -45,45 +49,54 @@ header {
     font-size: 16px;
 }
 
-.navbar-toggler{
-    margin-left: 200px; 
+.navbar-toggler {
+    margin-left: 200px;
+    background-color: rgba(34, 203, 245, 0.822);
 }
 
 
 
 
 
-.home:hover{
+.home:hover,
+body[data-page="home"] header > a[href="#"]:hover {
     background: #00aeff;
 }
 
-.nome_jogador {
+.nome_jogador,
+body[data-page="home"] header > a[href="#"] img {
     margin-right: auto;
     width: 50px;
     
 }
 
-.nav_menu {
+.nav_menu,
+body[data-page="home"] header nav ul {
     list-style: none;
 }
 
-.nav_menu li {
+.nav_menu li,
+body[data-page="home"] header nav ul li {
     display: inline-block;
     flex-wrap: wrap;
     padding: 20px;
 }
 
-.nav_menu li a {
+.nav_menu li a,
+body[data-page="home"] header nav ul li a {
     transition: all 0.3s ease 0s;
 }
 
-.nav_menu li a:hover {
+.nav_menu li a:hover,
+body[data-page="home"] header nav ul li a:hover {
     color: #007bff;
 }
 
 
 
-button {
+button,
+body[data-page="home"] header nav > a[href="./contato.html"],
+body[data-page="home"] #sobre a[href="contato.html"] {
     padding: 9px 25px;
     background: #007bff;
     border: none;
@@ -97,21 +110,25 @@ button {
 
 
 
-button:hover {
+button:hover,
+body[data-page="home"] header nav > a[href="./contato.html"]:hover,
+body[data-page="home"] #sobre a[href="contato.html"]:hover {
     background: #00aeff;
 }
 
-.Logo {
+.Logo,
+body[data-page="home"] > section[aria-label="Logo da seleção"] {
     text-align: center;
     background: #030527;
     margin-top: 93px;
 }
 
-.Logo p{
+.Logo p {
     color: white;
 }
 
-.Logo img {
+.Logo img,
+body[data-page="home"] > section[aria-label="Logo da seleção"] img {
     width: 250px;    
 }
 
@@ -125,11 +142,13 @@ section{
 /*IMAGENS DOS JOGADORES*/
 
 
-.imagens {
+.imagens,
+body[data-page="home"] > section[aria-label="Galeria de jogadores"] {
     text-align: center;
 }
 
-.imagens img {
+.imagens img,
+body[data-page="home"] > section[aria-label="Galeria de jogadores"] img {
     display: inline-block;
     width: 350px;
     transition: all 1.3s ease 0s;
@@ -141,7 +160,8 @@ section{
     
 }
 
-.imagens img:hover {
+.imagens img:hover,
+body[data-page="home"] > section[aria-label="Galeria de jogadores"] img:hover {
     width: 450px;
     opacity: 1;
     box-shadow: 10px 10px 10px 0 #000000;
@@ -161,7 +181,15 @@ main{
 }
 
 #Cards{
+    width: calc(100% - 180px);
+    max-width: 1000px;
     margin: 90px;
+}
+
+#Cards .carousel,
+#Cards .carousel-item,
+#Cards .card {
+    width: 100%;
 }
 .carousel-control-prev{
     display: flex;
@@ -175,6 +203,13 @@ main{
 .card-body h3 {
     margin-top: auto;
 }
+
+/* Mantém todas as fotos do carrossel com o mesmo tamanho */
+.card-imagens {
+    width: 100%;
+    height: auto;
+}
+
 .carousel-control-prev:hover,
 .carousel-control-next:hover {
     background-color: transparent; 
@@ -233,60 +268,59 @@ form textarea{
 
 
 
-/* ESTILO DO SOBRE */
-article{
+/* Apresentação da página inicial */
+body[data-page="home"] #sobre {
     width: 65%;
-}
-
-.flex{
-    display: flex;
-}
-.sobre-btn{
-    margin-left: 0;
-}
-.img-sobre img{
-    width: 500px;
-    /* border-radius: 100%; */
-}
-
-
-
-article{
-    margin-top: 30px;
     padding: 40px 4%; 
     opacity: 5;
     color: white;
+    text-align: left;
 }
 
-.sobre{
+body[data-page="home"] #sobre {
     margin-top: 80px;
 }
 
-article.sobre .flex{
+.flex,
+body[data-page="home"] #sobre > div {
+    display: flex;
+}
+
+body[data-page="home"] #sobre > div {
     align-items: center;
     justify-content: center;
     gap: 90px;
 }
 
-.sobre h1{
+body[data-page="home"] #sobre a[href="contato.html"] {
+    display: inline-block;
+    margin-left: 0;
+}
+
+.img-sobre img,
+body[data-page="home"] #sobre figure img {
+    width: 500px;
+}
+
+body[data-page="home"] #sobre h1 {
     font-size: 42px;
     line-height: 40px;
     text-transform: uppercase;
     
 }
 
-.sobre h1 span{
+body[data-page="home"] #sobre h1 span {
     color: #00aeff;
     font-size: 84px;
     
 }
 
-.texto-sobre span{
+body[data-page="home"] #sobre > div > div:first-child > p span {
     color: #20a4e0;
     font-weight: 800;
 }
 
-.sobre .texto-sobre p{
+body[data-page="home"] #sobre > div > div:first-child > p {
     color: #fff;
     margin: 40px 0;
     
@@ -355,69 +389,177 @@ footer{
 
 
 @media (max-width: 700px) {
-
-        
-        body{
-            background-color: #00022F;
-            margin-right: 0;
-        }    
-
-        .Logo-contato{
-            margin-top: 250px;
-        }
-
-        /* .Logo-jogadores{
-            margin-top: 300px;
-        } */
-
-        .btn-contato{
-            display: none;
-        }
-      
-       
-        .img-sobre{
-            display: none;
-        }
-
-        .sobre {
-            text-align: center;
-            margin-top: 0px;
-        }
-
-        .imagens{
-            width: 100px;
-            display: flex;
-        }
-
-        .imagens .ultima{
-            display: none;
-        }
-
-        .sobre-btn{
-            width: 300px;
-        }
-
-        textarea{
-            width: 280px;
-        }
-
-
-        form input{
-            width: 280px;
-        }
-
-        
+    #Cards {
+        width: calc(100% - 40px);
+        margin: 90px 20px;
     }
 
-
-    @media (max-width: 700px) {
-        .obrigado h1{
-            font-size: 2rem;
-
-        }& p{
-            font-size: 1rem;
-            text-align: center;
-        }
+    body {
+        background-color: #00022F;
+        margin-right: 0;
     }
+
+    .Logo-contato {
+        margin-top: 250px;
+    }
+
+    .btn-contato {
+        display: none;
+    }
+
+    .img-sobre,
+    body[data-page="home"] #sobre figure {
+        display: none;
+    }
+
+    .sobre,
+    body[data-page="home"] #sobre {
+        text-align: center;
+        margin-top: 0;
+    }
+
+    .imagens,
+    body[data-page="home"] > section[aria-label="Galeria de jogadores"] {
+        width: 100px;
+        display: flex;
+    }
+
+    .imagens .ultima {
+        display: none;
+    }
+
+    .sobre-btn,
+    body[data-page="home"] #sobre a[href="contato.html"] {
+        width: auto;
+    }
+
+    textarea,
+    form input {
+        width: 280px;
+    }
+}
+
+/* Ajustes responsivos da página inicial */
+@media (max-width: 767px) {
+    body[data-page="home"] header {
+        padding: 10px 16px;
+    }
+
+    body[data-page="home"] header > a[href="#"] {
+        margin-bottom: 0;
+    }
+
+    body[data-page="home"] header .navbar-toggler {
+        margin-left: auto;
+        margin-bottom: 0;
+    }
+
+    body[data-page="home"] header nav {
+        width: 100%;
+        text-align: center;
+    }
+
+    body[data-page="home"] header nav ul {
+        width: 100%;
+        flex-direction: column;
+        margin: 10px 0 0;
+    }
+
+    body[data-page="home"] header nav ul li {
+        display: block;
+        padding: 8px 0;
+    }
+
+    body[data-page="home"] header nav > a[href="./contato.html"] {
+        display: inline-block;
+        width: auto;
+        max-width: 100%;
+        margin: 10px auto 0;
+        white-space: nowrap;
+    }
+
+    body[data-page="home"] > section[aria-label="Logo da seleção"] {
+        margin-top: 75px;
+    }
+
+    body[data-page="home"] > section[aria-label="Galeria de jogadores"] {
+        display: flex;
+        flex-wrap: wrap;
+        width: 100%;
+    }
+
+    body[data-page="home"] > section[aria-label="Galeria de jogadores"] img {
+        width: 50%;
+        max-width: 50%;
+        opacity: 0.7;
+    }
+
+    body[data-page="home"] > section[aria-label="Galeria de jogadores"] img:hover {
+        width: 50%;
+        opacity: 1;
+    }
+
+    body[data-page="home"] #sobre {
+        width: 100%;
+        margin-top: 0;
+        padding: 48px 20px;
+        text-align: center;
+    }
+
+    body[data-page="home"] #sobre > div {
+        flex-direction: column;
+        gap: 0;
+    }
+
+    body[data-page="home"] #sobre h1 {
+        font-size: 2rem;
+        line-height: 1.1;
+    }
+
+    body[data-page="home"] #sobre h1 span {
+        font-size: 3.5rem;
+    }
+
+    body[data-page="home"] #sobre > div > div:first-child > p {
+        margin: 28px 0;
+    }
+
+    body[data-page="home"] #sobre a[href="contato.html"] {
+        display: inline-block;
+        width: auto;
+        max-width: 100%;
+        margin: 0;
+        white-space: nowrap;
+    }
+
+    body[data-page="home"] #sobre figure {
+        display: none;
+    }
+
+    body[data-page="home"] footer .container > div:first-child {
+        gap: 16px;
+    }
+
+    body[data-page="home"] footer .container > div:first-child > div,
+    body[data-page="home"] footer .container > div:first-child > ul {
+        width: 100%;
+        justify-content: center;
+    }
+
+    body[data-page="home"] footer nav ul {
+        flex-wrap: wrap;
+    }
+}
+
+@media (max-width: 700px) {
+    .obrigado h1 {
+        font-size: 2rem;
+    }
+
+    .obrigado p {
+        font-size: 1rem;
+        text-align: center;
+    }
+}
 
 
